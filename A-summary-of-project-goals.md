@@ -20,7 +20,7 @@ Meta requirements:
 
 &nbsp;&nbsp;b. the ability to associate a single email address with multiple entries in the database.  This is because the same person (or same contact person) may be the author of multiple software tools.  The implication is that things like the recovery scheme have to work for the case where a user has multiple database entries associated with them.
 
-&nbsp;&nbsp;c. a "superuser" for administrative actions.  For instance, we may need to go in and edit data for an entry, or change the owner of an entry, and so on.  It would be best if that didn't require mucking around with the database directly, but rather using the same interface as everyone else -- perhaps simply by having permissions associated with users, and letting us allow specific users (i.e., the developers) to be able to edit any database entry.
+&nbsp;&nbsp;c. a "superuser" for administrative actions.  For instance, we may need to go in and edit data for an entry, or change the owner of an entry, and so on.  It would be best if that didn't require mucking around with the database directly, but rather using the same interface as everyone else -- perhaps simply by having permissions associated with users, and letting us designate specific users (i.e., the developers) as being able to edit any database entry.
 
 &nbsp;&nbsp;d. clean separation between front-end viewers (table, pivot) and the data services, so that we can try alternative front ends without having to change the data storage and communication scheme.
 
